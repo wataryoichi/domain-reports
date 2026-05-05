@@ -1,0 +1,5 @@
+このリポジトリは GitHub Pages で公開中です。
+https://github.com/wataryoichi/domain-reports
+
+domain_ai/ とは関連プロジェクトですが、Pages デプロイのため独立リポとして維持しています。
+移動・統合しないでください。
